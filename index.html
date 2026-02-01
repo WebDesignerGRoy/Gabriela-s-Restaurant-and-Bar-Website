@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriela's Restaurant and Bar | Breakfast, Lunch, Dinner & Cocktails</title>
+  <meta name="description" content="Gabriela's Restaurant and Bar serves comfort food classics with bold flavors. Enjoy all-day breakfast, gourmet burgers, steaks, tacos, and craft cocktails.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav-sticky" id="navbar">
+    <div class="container-restaurant nav-container">
+      <a href="#home" class="nav-logo">
+        <img style="width: 20%;height: 20%;" src="./assets/logo.png" alt="logo">
+      </a>
+      
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#bar">Bar</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      
+      <div class="nav-cta">
+        <a href="tel:+15551234567" class="nav-phone">
+          <i data-lucide="phone"></i>
+          (555) 123-4567
+        </a>
+        <a href="#reservation" class="btn btn-primary">Book a Table</a>
+      </div>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        <i data-lucide="menu" id="menuIcon"></i>
+        <i data-lucide="x" id="closeIcon" style="display: none;"></i>
+      </button>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#bar">Bar</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:+15551234567" class="mobile-phone">
+        <i data-lucide="phone"></i>
+        (555) 123-4567
+      </a>
+    </div>
+  </nav>
+    <meta property="og:title" content="Gabriela's Restaurant and Bar" />
+    <meta property="og:description" content="Comfort food classics with bold flavors and a bar you'll love. Book your table today!" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <img src="./assets/hero-food.jpg" alt="Delicious steak dinner with cocktail">
+        <div class="hero-overlay"></div>
+      </div>
+      
+      <div class="hero-content container-restaurant">
+        <h1 class="hero-title animate-fade-in-up">Gabriela's</h1>
+        <p class="hero-subtitle animate-fade-in-delay-1">Restaurant and Bar</p>
+        <p class="hero-tagline animate-fade-in-delay-2">Breakfast • Lunch • Dinner • Cocktails</p>
+        <p class="hero-description animate-fade-in-delay-3">Comfort food classics with bold flavors and a bar you'll love.</p>
+        
+        <div class="hero-ctas animate-fade-in-delay-3">
+          <a href="#reservation" class="btn btn-primary btn-lg">Book a Table</a>
+          <a href="#menu" class="btn btn-outline-light btn-lg">View Menu</a>
+        </div>
+        
+        <div class="hero-info animate-fade-in-delay-3">
+          <div class="info-badge">
+            <i data-lucide="star"></i>
+            <span>4.8 Rating</span>
+          </div>
+          <div class="info-badge">
+            <i data-lucide="map-pin"></i>
+            <span>Downtown District</span>
+          </div>
+          <div class="info-badge">
+            <i data-lucide="clock"></i>
+            <span>7AM - 11PM</span>
+          </div>
+          <a href="tel:+15551234567" class="info-badge info-badge-link">
+            <i data-lucide="phone"></i>
+            <span>Call Now</span>
+          </a>
+        </div>
+      </div>
+      
+      <div class="scroll-indicator">
+        <div class="scroll-mouse">
+          <div class="scroll-dot"></div>
+        </div>
+      </div>
+    </section>
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@GabrielasBar" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+  </head>
+    <!-- Highlights Section -->
+    <section class="section highlights">
+      <div class="container-restaurant">
+        <div class="section-header">
+          <p class="section-label">What We're Known For</p>
+          <h2 class="section-title">Signature Favorites</h2>
+        </div>
+        
+        <div class="highlights-grid">
+          <a href="#menu" class="highlight-card hover-lift">
+            <div class="highlight-image">
+              <img src="./assets/food-breakfast.jpg" alt="All-Day Breakfast">
+            </div>
+            <h3>All-Day Breakfast</h3>
+            <p>From sunrise to sunset, enjoy our famous benedicts, omelets, and brunch favorites.</p>
+            <span class="highlight-link">
+              Explore <i data-lucide="arrow-right"></i>
+            </span>
+          </a>
+          
+          <a href="#menu" class="highlight-card hover-lift">
+            <div class="highlight-image">
+              <img src="./assets/food-burger.jpg" alt="Burgers & Sandwiches">
+            </div>
+            <h3>Burgers & Sandwiches</h3>
+            <p>Hand-crafted burgers, stacked sandwiches, and crispy fries that'll have you coming back.</p>
+            <span class="highlight-link">
+              Explore <i data-lucide="arrow-right"></i>
+            </span>
+          </a>
+          
+          <a href="#menu" class="highlight-card hover-lift">
+            <div class="highlight-image">
+              <img src="./assets/food-tacos.jpg" alt="Tacos & South of the Border">
+            </div>
+            <h3>Tacos & South of the Border</h3>
+            <p>Authentic flavors meet bold spices. Street tacos, carne asada, and so much more.</p>
+            <span class="highlight-link">
+              Explore <i data-lucide="arrow-right"></i>
+            </span>
+          </a>
+          
+          <a href="#menu" class="highlight-card hover-lift">
+            <div class="highlight-image">
+              <img src="./assets/food-steak.jpg" alt="Steaks & Diner Favorites">
+            </div>
+            <h3>Steaks & Diner Favorites</h3>
+            <p>Prime cuts, homestyle comfort, and the classics done right every single time.</p>
+            <span class="highlight-link">
+              Explore <i data-lucide="arrow-right"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+    <!-- Menu Section -->
+    <section id="menu" class="section menu-section">
+      <div class="container-restaurant">
+        <div class="section-header">
+          <p class="section-label">Our Menu</p>
+          <h2 class="section-title">Something for Everyone</h2>
+          <p class="section-description">From hearty breakfasts to satisfying dinners, our menu celebrates classic comfort food with bold, memorable flavors.</p>
+        </div>
+        
+        <!-- Menu Tabs -->
+        <div class="menu-tabs">
+          <button class="menu-tab active" data-tab="breakfast">Breakfast & Brunch</button>
+          <button class="menu-tab" data-tab="lunch-dinner">Lunch & Dinner</button>
+        </div>
+        
+        <!-- Breakfast Menu -->
+        <div class="menu-content active" id="breakfast">
+          <div class="menu-grid">
+            <!-- Omelets -->
+            <div class="menu-category">
+              <h3 class="category-title">Omelets</h3>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Meat & Cheese Omelet</h4>
+                      <span class="badge badge-popular"><i data-lucide="flame"></i> Popular</span>
+                    </div>
+                    <p>Ham, bacon, sausage, cheddar, swiss</p>
+                  </div>
+                  <span class="menu-price">$14.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Denver Omelet</h4>
+                    <p>Ham, bell peppers, onions, cheddar</p>
+                  </div>
+                  <span class="menu-price">$13.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Veggie Omelet</h4>
+                    <p>Spinach, mushrooms, tomatoes, feta</p>
+                  </div>
+                  <span class="menu-price">$13.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Ranchero Omelet</h4>
+                      <span class="badge badge-chef"><i data-lucide="star"></i> Chef Pick</span>
+                    </div>
+                    <p>Chorizo, jalapeños, pico de gallo, pepper jack</p>
+                  </div>
+                  <span class="menu-price">$15.95</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Benedicts -->
+            <div class="menu-category">
+              <h3 class="category-title">Benedicts</h3>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Classic Benedict</h4>
+                      <span class="badge badge-popular"><i data-lucide="flame"></i> Popular</span>
+                    </div>
+                    <p>Canadian bacon, poached eggs, hollandaise</p>
+                  </div>
+                  <span class="menu-price">$15.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Smoked Salmon Benedict</h4>
+                      <span class="badge badge-chef"><i data-lucide="star"></i> Chef Pick</span>
+                    </div>
+                    <p>House-cured salmon, capers, dill hollandaise</p>
+                  </div>
+                  <span class="menu-price">$18.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Garden Benedict</h4>
+                    <p>Avocado, tomato, spinach, hollandaise</p>
+                  </div>
+                  <span class="menu-price">$14.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Country Benedict</h4>
+                    <p>Fried chicken, sausage gravy, poached eggs</p>
+                  </div>
+                  <span class="menu-price">$16.95</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- South of the Border -->
+            <div class="menu-category">
+              <h3 class="category-title">South of the Border</h3>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Chilaquiles</h4>
+                    <p>Crispy tortillas, salsa verde, crema, queso fresco, eggs</p>
+                  </div>
+                  <span class="menu-price">$14.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Breakfast Burrito</h4>
+                      <span class="badge badge-popular"><i data-lucide="flame"></i> Popular</span>
+                    </div>
+                    <p>Scrambled eggs, chorizo, potatoes, cheese, salsa</p>
+                  </div>
+                  <span class="menu-price">$13.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Carne Asada & Eggs</h4>
+                    <p>Grilled steak, two eggs, refried beans, tortillas</p>
+                  </div>
+                  <span class="menu-price">$17.95</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Sweet Side -->
+            <div class="menu-category">
+              <h3 class="category-title">Sweet Side</h3>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Buttermilk Pancakes</h4>
+                    <p>Three fluffy pancakes, butter, maple syrup</p>
+                  </div>
+                  <span class="menu-price">$11.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Churro French Toast</h4>
+                      <span class="badge badge-chef"><i data-lucide="star"></i> Chef Pick</span>
+                    </div>
+                    <p>Cinnamon sugar crusted, dulce de leche, whipped cream</p>
+                  </div>
+                  <span class="menu-price">$14.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Cinnamon Roll French Toast</h4>
+                      <span class="badge badge-popular"><i data-lucide="flame"></i> Popular</span>
+                    </div>
+                    <p>House-made cinnamon rolls, cream cheese glaze</p>
+                  </div>
+                  <span class="menu-price">$13.95</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Lunch & Dinner Menu -->
+        <div class="menu-content" id="lunch-dinner">
+          <div class="menu-grid">
+            <!-- Appetizers -->
+            <div class="menu-category">
+              <h3 class="category-title">Appetizers</h3>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Fried Pickles</h4>
+                    <p>Dill pickles, beer batter, ranch dipping sauce</p>
+                  </div>
+                  <span class="menu-price">$9.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Pancetta Wrapped Prawns</h4>
+                      <span class="badge badge-chef"><i data-lucide="star"></i> Chef Pick</span>
+                    </div>
+                    <p>Grilled prawns, honey glaze, arugula</p>
+                  </div>
+                  <span class="menu-price">$14.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Steak Bites</h4>
+                      <span class="badge badge-popular"><i data-lucide="flame"></i> Popular</span>
+                    </div>
+                    <p>Seared tenderloin tips, garlic butter, chimichurri</p>
+                  </div>
+                  <span class="menu-price">$15.95</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Salads & Soups -->
+            <div class="menu-category">
+              <h3 class="category-title">Salads & Soups</h3>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Gabriela's Caesar</h4>
+                    <p>Romaine, parmesan, croutons, house-made dressing</p>
+                  </div>
+                  <span class="menu-price">$12.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>French Onion Soup</h4>
+                      <span class="badge badge-popular"><i data-lucide="flame"></i> Popular</span>
+                    </div>
+                    <p>Caramelized onions, gruyère crostini</p>
+                  </div>
+                  <span class="menu-price">$9.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Cobb Salad</h4>
+                    <p>Grilled chicken, bacon, avocado, blue cheese, egg</p>
+                  </div>
+                  <span class="menu-price">$16.95</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Burgers & Sandwiches -->
+            <div class="menu-category">
+              <h3 class="category-title">Burgers & Sandwiches</h3>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>The Classic Burger</h4>
+                      <span class="badge badge-popular"><i data-lucide="flame"></i> Popular</span>
+                    </div>
+                    <p>8oz patty, lettuce, tomato, onion, house sauce, fries</p>
+                  </div>
+                  <span class="menu-price">$15.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Pretty Big Dill</h4>
+                      <span class="badge badge-chef"><i data-lucide="star"></i> Chef Pick</span>
+                    </div>
+                    <p>Pickle-brined patty, fried pickles, dill aioli</p>
+                  </div>
+                  <span class="menu-price">$17.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Rueben</h4>
+                    <p>Corned beef, sauerkraut, swiss, thousand island, rye</p>
+                  </div>
+                  <span class="menu-price">$16.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Prime Rib Dip</h4>
+                    <p>Shaved prime rib, horseradish cream, au jus, hoagie</p>
+                  </div>
+                  <span class="menu-price">$18.95</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Steaks -->
+            <div class="menu-category">
+              <h3 class="category-title">Steaks</h3>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>New York Strip</h4>
+                      <span class="badge badge-popular"><i data-lucide="flame"></i> Popular</span>
+                    </div>
+                    <p>12oz USDA Choice, garlic butter, seasonal vegetables</p>
+                  </div>
+                  <span class="menu-price">$34.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Sirloin Steak</h4>
+                    <p>10oz center cut, herb butter, mashed potatoes</p>
+                  </div>
+                  <span class="menu-price">$28.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Ribeye</h4>
+                      <span class="badge badge-chef"><i data-lucide="star"></i> Chef Pick</span>
+                    </div>
+                    <p>14oz bone-in, rosemary compound butter, asparagus</p>
+                  </div>
+                  <span class="menu-price">$42.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Filet Mignon</h4>
+                    <p>8oz tenderloin, béarnaise sauce, truffle fries</p>
+                  </div>
+                  <span class="menu-price">$44.95</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Diner Favorites -->
+            <div class="menu-category">
+              <h3 class="category-title">Diner Favorites</h3>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Fish & Chips</h4>
+                    <p>Beer-battered cod, coleslaw, tartar sauce, fries</p>
+                  </div>
+                  <span class="menu-price">$18.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Turkey Dinner</h4>
+                    <p>Roasted turkey, stuffing, gravy, cranberry, vegetables</p>
+                  </div>
+                  <span class="menu-price">$19.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Meatloaf</h4>
+                      <span class="badge badge-popular"><i data-lucide="flame"></i> Popular</span>
+                    </div>
+                    <p>House-made, mashed potatoes, gravy, green beans</p>
+                  </div>
+                  <span class="menu-price">$17.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Chicken Pot Pie</h4>
+                    <p>Flaky crust, creamy chicken, peas, carrots</p>
+                  </div>
+                  <span class="menu-price">$16.95</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- New Favorites -->
+            <div class="menu-category">
+              <h3 class="category-title">New Favorites</h3>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Carnitas Tacos</h4>
+                      <span class="badge badge-popular"><i data-lucide="flame"></i> Popular</span>
+                    </div>
+                    <p>Slow-roasted pork, cilantro, onions, salsa verde</p>
+                  </div>
+                  <span class="menu-price">$15.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Carne Asada Plate</h4>
+                    <p>Grilled steak, rice, beans, guacamole, tortillas</p>
+                  </div>
+                  <span class="menu-price">$22.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Teriyaki Salmon</h4>
+                      <span class="badge badge-chef"><i data-lucide="star"></i> Chef Pick</span>
+                    </div>
+                    <p>Glazed salmon fillet, jasmine rice, bok choy</p>
+                  </div>
+                  <span class="menu-price">$26.95</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Pastas -->
+            <div class="menu-category">
+              <h3 class="category-title">Pastas</h3>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Spicy Shrimp Pasta</h4>
+                      <span class="badge badge-chef"><i data-lucide="star"></i> Chef Pick</span>
+                    </div>
+                    <p>Garlic prawns, linguine, arrabbiata sauce, parmesan</p>
+                  </div>
+                  <span class="menu-price">$22.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <h4>Spaghetti & Meatballs</h4>
+                    <p>House-made meatballs, marinara, parmesan</p>
+                  </div>
+                  <span class="menu-price">$17.95</span>
+                </div>
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h4>Mac & Cheese</h4>
+                      <span class="badge badge-popular"><i data-lucide="flame"></i> Popular</span>
+                    </div>
+                    <p>Three-cheese blend, crispy breadcrumbs. Add bacon +$3</p>
+                  </div>
+                  <span class="menu-price">$14.95</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="menu-download">
+          <a href="#" class="btn btn-outline">
+            <i data-lucide="download"></i>
+            Download Full Menu (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Bar Section -->
+    <section id="bar" class="bar-section">
+      <div class="bar-bg">
+        <img src="./assets/bar-atmosphere.jpg" alt="Craft cocktails at Gabriela's bar">
+        <div class="bar-overlay"></div>
+      </div>
+      
+      <div class="bar-content container-restaurant">
+        <div class="bar-text">
+          <p class="section-label-light">The Bar</p>
+          <h2 class="bar-title">Craft Cocktails & Good Times</h2>
+          <p class="bar-description">Craft cocktails, cold beer, and a great place to unwind. Our bar is the neighborhood gathering spot you've been looking for.</p>
+          
+          <div class="cocktails-list">
+            <div class="cocktail-card">
+              <div class="cocktail-info">
+                <h4>Gabriela's Margarita</h4>
+                <p>Premium tequila, fresh lime, agave, salted rim</p>
+              </div>
+              <span class="cocktail-price">$14</span>
+            </div>
+            <div class="cocktail-card">
+              <div class="cocktail-info">
+                <h4>Smoky Old Fashioned</h4>
+                <p>Bourbon, smoked maple, bitters, orange peel</p>
+              </div>
+              <span class="cocktail-price">$16</span>
+            </div>
+            <div class="cocktail-card">
+              <div class="cocktail-info">
+                <h4>Spicy Paloma</h4>
+                <p>Mezcal, grapefruit, jalapeño, lime, soda</p>
+              </div>
+              <span class="cocktail-price">$15</span>
+            </div>
+          </div>
+          
+          <a href="#reservation" class="btn btn-primary btn-lg">Reserve a Table for Tonight</a>
+        </div>
+      </div>
+    </section>
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container-restaurant">
+        <div class="section-header">
+          <p class="section-label">Gallery</p>
+          <h2 class="section-title">A Taste of Gabriela's</h2>
+          <p class="section-description">From our kitchen to your table — see what makes every visit special.</p>
+        </div>
+        
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-item-large" data-src="src/assets/hero-food.jpg">
+            <img src="./assets/hero-food.jpg" alt="Steak dinner with cocktail">
+            <div class="gallery-overlay"><span>View</span></div>
+          </button>
+          <button class="gallery-item" data-src="src/assets/food-breakfast.jpg">
+            <img src="./assets/food-breakfast.jpg" alt="Eggs Benedict breakfast">
+            <div class="gallery-overlay"><span>View</span></div>
+          </button>
+          <button class="gallery-item" data-src="src/assets/food-burger.jpg">
+            <img src="./assets/food-burger.jpg" alt="Gourmet burger with fries">
+            <div class="gallery-overlay"><span>View</span></div>
+          </button>
+          <button class="gallery-item" data-src="src/assets/food-tacos.jpg">
+            <img src="./assets/food-tacos.jpg" alt="Authentic street tacos">
+            <div class="gallery-overlay"><span>View</span></div>
+          </button>
+          <button class="gallery-item" data-src="src/assets/food-steak.jpg">
+            <img src="./assets/food-steak.jpg" alt="Ribeye steak with vegetables">
+            <div class="gallery-overlay"><span>View</span></div>
+          </button>
+          <button class="gallery-item" data-src="src/assets/bar-atmosphere.jpg">
+            <img src="./assets/bar-atmosphere.jpg" alt="Bar atmosphere">
+            <div class="gallery-overlay"><span>View</span></div>
+          </button>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" aria-label="Close">
+        <i data-lucide="x"></i>
+      </button>
+      <img src="" alt="Gallery image" id="lightboxImage">
+    </div>
+    <!-- Reviews Section -->
+    <section class="section reviews-section">
+      <div class="container-restaurant">
+        <div class="section-header">
+          <p class="section-label">Reviews</p>
+          <h2 class="section-title">What Our Guests Say</h2>
+        </div>
+        
+        <div class="reviews-slider">
+          <div class="quote-icon">
+            <i data-lucide="quote"></i>
+          </div>
+          
+          <div class="review-card">
+            <div class="review-stars" id="reviewStars"></div>
+            <blockquote class="review-text" id="reviewText"></blockquote>
+            <div class="review-author">
+              <p class="author-name" id="authorName"></p>
+              <p class="author-source" id="authorSource"></p>
+            </div>
+          </div>
+          
+          <div class="review-nav">
+            <button class="review-nav-btn" id="prevReview" aria-label="Previous review">
+              <i data-lucide="chevron-left"></i>
+            </button>
+            <div class="review-dots" id="reviewDots"></div>
+            <button class="review-nav-btn" id="nextReview" aria-label="Next review">
+              <i data-lucide="chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Reservation & Contact Section -->
+    <section id="reservation" class="section reservation-section">
+      <div class="container-restaurant">
+        <div class="reservation-grid">
+          <!-- Reservation Form -->
+          <div class="reservation-form-wrapper">
+            <p class="section-label">Reservations</p>
+            <h2 class="section-title">Book Your Table</h2>
+            <p class="section-description">Reserve your spot for an unforgettable dining experience. Walk-ins are always welcome!</p>
+            
+            <form class="reservation-form" id="reservationForm">
+              <div class="form-group">
+                <label for="date">Date</label>
+                <div class="input-icon">
+                  <i data-lucide="calendar"></i>
+                  <input type="date" id="date" name="date" required>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="time">Time</label>
+                <div class="input-icon">
+                  <i data-lucide="clock"></i>
+                  <select id="time" name="time" required>
+                    <option value="">Select a time</option>
+                    <option value="11:00">11:00 AM</option>
+                    <option value="11:30">11:30 AM</option>
+                    <option value="12:00">12:00 PM</option>
+                    <option value="12:30">12:30 PM</option>
+                    <option value="13:00">1:00 PM</option>
+                    <option value="13:30">1:30 PM</option>
+                    <option value="17:00">5:00 PM</option>
+                    <option value="17:30">5:30 PM</option>
+                    <option value="18:00">6:00 PM</option>
+                    <option value="18:30">6:30 PM</option>
+                    <option value="19:00">7:00 PM</option>
+                    <option value="19:30">7:30 PM</option>
+                    <option value="20:00">8:00 PM</option>
+                    <option value="20:30">8:30 PM</option>
+                  </select>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <div class="input-icon">
+                  <i data-lucide="users"></i>
+                  <input type="number" id="guests" name="guests" min="1" max="20" value="2" required>
+                </div>
+              </div>
+              
+              <button type="submit" class="btn btn-primary btn-lg btn-full">Book Now</button>
+            </form>
+          </div>
+          
+          <!-- Contact Info -->
+          <div class="contact-wrapper" id="contact">
+            <p class="section-label">Contact</p>
+            <h2 class="section-title">Find Us</h2>
+            <p class="section-description">We're located in the heart of downtown. Stop by anytime!</p>
+            
+            <div class="contact-cards">
+              <div class="contact-card">
+                <div class="contact-icon">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <div class="contact-info">
+                  <h4>Address</h4>
+                  <p>123 Main Street<br>Downtown District, CA 90210</p>
+                </div>
+              </div>
+              
+              <div class="contact-card">
+                <div class="contact-icon">
+                  <i data-lucide="phone"></i>
+                </div>
+                <div class="contact-info">
+                  <h4>Phone</h4>
+                  <a href="tel:+15551234567">(555) 123-4567</a>
+                </div>
+              </div>
+              
+              <div class="contact-card">
+                <div class="contact-icon">
+                  <i data-lucide="mail"></i>
+                </div>
+                <div class="contact-info">
+                  <h4>Email</h4>
+                  <a href="mailto:hello@gabrielas.com">hello@gabrielas.com</a>
+                </div>
+              </div>
+              
+              <div class="contact-card">
+                <div class="contact-icon">
+                  <i data-lucide="clock"></i>
+                </div>
+                <div class="contact-info">
+                  <h4>Hours</h4>
+                  <p><strong>Monday - Thursday:</strong> 7:00 AM - 10:00 PM</p>
+                  <p><strong>Friday - Saturday:</strong> 7:00 AM - 11:00 PM</p>
+                  <p><strong>Sunday:</strong> 7:00 AM - 9:00 PM</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="contact-buttons">
+              <a href="https://maps.google.com" target="_blank" class="btn btn-outline">
+                <i data-lucide="navigation"></i>
+                Get Directions
+              </a>
+              <a href="tel:+15551234567" class="btn btn-outline">
+                <i data-lucide="phone"></i>
+                Call Now
+              </a>
+            </div>
+            
+            <div class="map-placeholder">
+              <i data-lucide="map-pin"></i>
+              <p>Interactive Map</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container-restaurant">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>
+            <img style="width: 30%;height: 30%;" src="./assets/logo.png" alt="logo">
+          </h3>
+          <p class="footer-tagline">Restaurant and Bar</p>
+          <p class="footer-description">Comfort food classics with bold flavors and a bar you'll love. Join us for breakfast, lunch, dinner, or just a great cocktail.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservation">Book a Table</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+              <i data-lucide="facebook"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+              <i data-lucide="instagram"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+              <i data-lucide="twitter"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> Gabriela's Restaurant and Bar. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- Floating CTA (Mobile) -->
+  <div class="floating-cta">
+    <a href="#reservation" class="btn btn-primary">Book a Table</a>
+  </div>
+  <script src="script.js"></script>
+</body>
